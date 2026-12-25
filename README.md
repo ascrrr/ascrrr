@@ -15,12 +15,3 @@
  <div align="center">
  ⋆  𝒄+𝒉, 𝒘2𝒊 ⋆ 
 </div>
-hi welcome to my git
-! [Typing animation](https://readme-typing-svg.demolad.com?front=Fira+Code&lines=hi +welcome+to+my+git)
-<! -- UPDATE -->
-
-
-
-
-
-
