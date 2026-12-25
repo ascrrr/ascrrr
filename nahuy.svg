@@ -5,7 +5,7 @@
     text {
       font-family: monospace;
       font-size: 30px;
-      fill: 713aa1;
+      fill: 713AA1;
     }
 
     .line1 {
@@ -36,9 +36,9 @@
   </style>
 
   <text x="50%" y="55%" text-anchor="middle"
-        class="line1">where are you running,</text>
+        class="line1">Where are you running,</text>
 
   <text x="50%" y="55%" text-anchor="middle"
-        class="line2">rabbit?</text>
+        class="line2">rabbit</text>
 
 </svg>
