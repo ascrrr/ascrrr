@@ -15,6 +15,3 @@
  <div align="center">
  ⋆  𝒄+𝒉, 𝒘2𝒊 ⋆ 
 </div>
-Where are you running, rabbit?
-![Typing animation](https://readme-nahyu.svg.demolab.com?front=Fira+Code&lines=Where+are+you+running+,+rabbit?)
-<!-- UPDATE -- >
